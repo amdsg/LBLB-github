@@ -2,446 +2,446 @@
 window.LBLB_PAPERS = {
  "数论": [
   {
-   "title": "The dual pair $\\mathrm{SL}_2^3/μ_2^Δ\\times \\mathrm{Spin}_8$ (1): principal series",
-   "link": "https://arxiv.org/abs/2612.06257v1",
-   "abs": "We study the exceptional dual pair $(\\mathbf{H},\\mathbf{G})=(\\mathrm{SL}_2^3/μ_2^Δ,\\mathrm{Spin}_8)$ in the split adjoint $\\mathrm{E}_7$ over a $p$-adic field $F$. For a Zariski open dense subset of inducing characters…",
-   "date": "2026-12-03",
-   "author": "Yiyang Wang"
+   "title": "Restricted sums in the prime affine plane and rank-two Property D",
+   "link": "https://arxiv.org/abs/2612.07936v1",
+   "abs": "We prove Gao's rank-two Property D conjecture for every $n\\ge2$. A sequence of $4n-4$ elements of $(\\mathbb Z/n\\mathbb Z)^2$ with no $n$-term zero sum consists of four distinct elements, each repeated $n-1$ times. For…",
+   "date": "2026-12-04",
+   "author": "Mingchang Liu"
   },
   {
-   "title": "Perfect powers with bases up to \\(10^4\\) in the Perrin and Padovan sequences",
-   "link": "https://arxiv.org/abs/2612.06222v1",
-   "abs": "Let \\((P_n)_{n \\geq 0}\\) be the sequence of Padovan numbers and \\((R_n)_{n \\geq 0}\\) the sequence of Perrin numbers. In this article, we solve the Diophantine equation \\(U_n = y^k\\), where \\(U_n \\in \\{P_n, R_n\\}\\), \\(k…",
-   "date": "2026-12-03",
-   "author": "Youba Bagayoko"
+   "title": "Erdős Problem #881 has a negative answer at order 17",
+   "link": "https://arxiv.org/abs/2612.07791v1",
+   "abs": "Erdős Problem #881 asks whether every minimal asymptotic basis $A$ of order $k$ has an infinite $B\\subseteq A$ such that $A\\setminus B$ is a basis of order $k+1$. We prove that the answer is negative for $k=17$: there…",
+   "date": "2026-12-04",
+   "author": "Max Guillabert"
   },
   {
-   "title": "On Gabriel's convexity theorem and zeros in the extended Selberg class",
-   "link": "https://arxiv.org/abs/2612.06113v1",
-   "abs": "We prove a weighted analogue of Gabriel's convexity theorem and some consequences for the extended Selberg class in connection with the Lindelöf hypothesis. In particular, under the zero-density hypothesis of Bombieri…",
-   "date": "2026-12-03",
-   "author": "Kevin Smith"
+   "title": "Primitive Polynomials over Finite Fields of the form $D_n(x,a)-b$",
+   "link": "https://arxiv.org/abs/2612.07665v1",
+   "abs": "Let $D_n(x,a)$ be the Dickson polynomial of degree $n$. We present a proof that for every odd $n\\ge 3$, and for every nonzero $a\\in\\mathbb{F}_q$, there exists a primitive polynomial over $\\mathbb{F}_q$ of the form…",
+   "date": "2026-12-04",
+   "author": "Gary McGuire"
   },
   {
-   "title": "Special values of zeta functions, higher Fitting ideals and the Birch--Tate formula for tori",
-   "link": "https://arxiv.org/abs/2612.06070v1",
-   "abs": "We deduce the Birch--Tate conjecture and the rank-zero Lichtenbaum formulas for totally real number fields from Kurihara's equivariant Iwasawa main theorem and the calculations of Kolster and Rognes--Weibel. For abelian…",
-   "date": "2026-12-03",
-   "author": "Xuyang Chen"
+   "title": "Periods of diagonal Green currents and derivatives of Jacquet--Rallis orbital integrals",
+   "link": "https://arxiv.org/abs/2612.07621v1",
+   "abs": "We prove an identity between periods of Green currents for the diagonal of a complex two-ball and derivatives of Jacquet--Rallis orbital integrals, modulo orbital integrals on the unitary group. This gives an…",
+   "date": "2026-12-04",
+   "author": "Congling Qiu"
   },
   {
-   "title": "$p$-adic higher Green functions and heights on Shimura curves",
-   "link": "https://arxiv.org/abs/2612.06009v1",
-   "abs": "In this article, we apply the Cerednik-Drinfeld uniformization of Shimura curves to give an explicit description of the $p$-adic height of Heegner cycles. We define a $p$-adic higher Green's function on the $p$-adic…",
-   "date": "2026-12-03",
-   "author": "Paolo Bordignon"
+   "title": "Large values of Dirichlet $L$-functions and their derivatives",
+   "link": "https://arxiv.org/abs/2612.07569v1",
+   "abs": "We study the maximum of $(-1)^{\\ell}\\Re L^{(\\ell)}(σ,χ)$ over primitive Dirichlet characters of prescribed parity and prime conductor $q$, including $\\ell=0$. Put $Φ(q)=(\\log q\\,\\log_3 q/\\log_2 q)^{1/2}$ and…",
+   "date": "2026-12-04",
+   "author": "Zikang Dong"
   }
  ],
  "几何": [
   {
-   "title": "Characterization of timelike curvature bounds via optimal transport",
-   "link": "https://arxiv.org/abs/2612.06249v1",
-   "abs": "We establish equivalent characterizations of timelike $k$-Ricci curvature bounds on globally hyperbolic spacetimes via displacement convexity of entropy between measures concentrated on $k$-dimensional spacelike…",
-   "date": "2026-12-03",
-   "author": "Christian Ketterer"
+   "title": "Sub-Finsler Carnot groups do not satisfy the curvature-dimension condition",
+   "link": "https://arxiv.org/abs/2612.07494v1",
+   "abs": "We prove that the curvature-dimension condition $\\mathsf{CD}(K,N)$ fails in every non-abelian sub-Finsler Carnot group endowed with a Haar measure, for any $K\\in\\mathbb{R}$ and $N\\in(1,\\infty)$. The proof combines a…",
+   "date": "2026-12-04",
+   "author": "Mattia Magnabosco"
   },
   {
-   "title": "TEMPLE: Coarse and Uniform Local Linear Embeddings of Persistence Measures, and Which Windows Detect a Difference",
-   "link": "https://arxiv.org/abs/2612.06154v1",
-   "abs": "When two populations of persistence diagrams differ, where do they differ? In cosmological halo catalogs much of the difference lies in the collective behavior of thousands of short-lived features. Populations are…",
-   "date": "2026-12-03",
-   "author": "Pramita Bagchi"
+   "title": "Unit arcs with prescribed chord: a one-parameter refinement of Moser's worm problem",
+   "link": "https://arxiv.org/abs/2612.07404v1",
+   "abs": "Moser's worm problem asks for the least area $α$ of a convex planar set containing a congruent copy of every arc of length one. We split the family of unit arcs according to the distance $t\\in[0,1]$ between their…",
+   "date": "2026-12-04",
+   "author": "Damiano Ognissanti"
   },
   {
-   "title": "A solution to the covariogram problem in $\\mathbb{R}^3$",
-   "link": "https://arxiv.org/abs/2612.06120v1",
-   "abs": "In 1986, Matheron asked whether a convex body $K$ in $\\mathbb{R}^n$ is determined by its covariogram $g_K(x)=\\mathrm{vol}_n(K\\cap(K+x))$ up to translation and reflection in a point. Bianchi constructed counterexamples…",
-   "date": "2026-12-03",
-   "author": "Yude Liu"
+   "title": "Discrete-time optimal pursuit in reach-avoid games",
+   "link": "https://arxiv.org/abs/2612.07371v1",
+   "abs": "We consider a classical differential game where a team of $n$ pursuers plays against a single evader who aims to reach a fixed target set in $\\mathbb R^d$, or at least to approach it as close as possible, avoiding…",
+   "date": "2026-12-04",
+   "author": "Sergei Ivanov"
   },
   {
-   "title": "Sharp Leaf Bounds and Intrinsic Distances for Merge Trees",
-   "link": "https://arxiv.org/abs/2612.05838v1",
-   "abs": "The interleaving distance $d_I$ on merge trees is intrinsic, but the paths that realize it may pass through trees with many more leaves than their endpoints. For finite merge trees $T,S$ and an integer $k$ at least the…",
-   "date": "2026-12-03",
-   "author": "Santiago Pineda Montoya"
+   "title": "Equiangular lines in dimension 19 and the lattice of a Seidel matrix",
+   "link": "https://arxiv.org/abs/2612.07140v1",
+   "abs": "We prove that the maximum cardinality of an equiangular line system in $\\mathbb R^{19}$ is $72$. We introduce the notion of the lattice of a Seidel matrix, an even lattice whose signature and determinant depend on the…",
+   "date": "2026-12-04",
+   "author": "Gary Greaves"
   },
   {
-   "title": "Monotonicity of Expected Face Numbers of Random Polytopes in R3",
-   "link": "https://arxiv.org/abs/2612.05819v1",
-   "abs": "Let $K \\subset \\R^3$ be a convex body, and let $P_n = \\conv(X_1,\\dots,X_n)$ be the convex hull of $n$ independent points drawn uniformly from $K$. We prove that for every convex body $K \\subset \\R^3$ and every integer…",
+   "title": "Building monostable Platonic solids",
+   "link": "https://arxiv.org/abs/2612.06550v1",
+   "abs": "In this paper we describe what we believe to be the first working models of two monostable Platonic solids, namely the regular octahedron and icosahedron. If supported on a horizontal plane, they would only rest in a…",
    "date": "2026-12-03",
-   "author": "Dror Aiger"
+   "author": "Gergő Almádi"
   }
  ],
  "代数": [
   {
-   "title": "Rescaling shapes the geometry and dynamics of learning in ReLU networks",
-   "link": "https://arxiv.org/abs/2612.06200v1",
-   "abs": "The rescaling symmetry of neural networks with homogeneous activations partitions the parameter space into orbits of observationally equivalent configurations. Gradient flow then confines every trajectory to an…",
-   "date": "2026-12-03",
-   "author": "Pierrick Leroy"
+   "title": "Freeness of Plane Curves and Singular Schemes of Foliations",
+   "link": "https://arxiv.org/abs/2612.07904v1",
+   "abs": "du Plessis and Wall proved that the total Tjurina number of a reduced plane curve is bounded in terms of its degree and of the minimal degree of a Jacobian syzygy, and the free curves are exactly the curves that attain…",
+   "date": "2026-12-04",
+   "author": "Aline Vilela Andrade"
   },
   {
-   "title": "Exact Realization and Fiber Geometry of Polynomial Neural Networks for $A_n$ and $D_n$ Singularities",
-   "link": "https://arxiv.org/abs/2612.06174v1",
-   "abs": "We study $A_n$ and $D_n$ singularities through polynomial neural networks with monomial activations. We introduce {\\it Separated Polynomial Neural Networks} (sPNNs for short) whose independent branches realize the…",
-   "date": "2026-12-03",
-   "author": "O. R. Akkol"
+   "title": "Machine Learning and Toric Calabi-Yau 3-folds: Volumes, Coamoeba and Brane Tilings",
+   "link": "https://arxiv.org/abs/2612.07886v1",
+   "abs": "We review applications of machine learning techniques to the study of toric Calabi-Yau 3-folds and their associated 4d N=1 supersymmetric quiver gauge theories given by brane tilings. We discuss regression and…",
+   "date": "2026-12-04",
+   "author": "Rak-Kyeong Seong"
   },
   {
-   "title": "The $Γ_{00}$ conjecture and hyperelliptic Jacobians",
-   "link": "https://arxiv.org/abs/2612.06158v1",
-   "abs": "We present two proofs of the $Γ_{00}$ conjecture of van Geemen and van der Geer and an application to a question of Smith and Varley on the geometry of the Gauss map.",
-   "date": "2026-12-03",
-   "author": "Samuel Grushevsky"
+   "title": "Permutahedral Classes and the Hodge-Riemann Relations for Matroids",
+   "link": "https://arxiv.org/abs/2612.07842v1",
+   "abs": "Let $Π(v)$ be the permutahedron which is the convex hull of the $S_n$-orbit of the vector $v$ in $\\mathbb{R}^n$, and let $L_M^{Π(v)}$ denote the restriction of the support function of $Π(v)$ to the Bergman fan of a…",
+   "date": "2026-12-04",
+   "author": "Spencer Backman"
   },
   {
-   "title": "Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D",
-   "link": "https://arxiv.org/abs/2612.06146v1",
-   "abs": "We study the recovery of a two-dimensional stiffness tensor from its slowness surface. A cubic polynomial characterizes tensors admitting two perpendicular reflection symmetries, known as orthotropic tensors. For…",
-   "date": "2026-12-03",
-   "author": "Antonio Cocan"
+   "title": "Maximal multipoint Seshadri constants and non-polyhedral nef cones",
+   "link": "https://arxiv.org/abs/2612.07738v1",
+   "abs": "We give a self-contained account of the recent proof, due to OpenAI, that multipoint Seshadri constants of an ample line bundle at very general points are maximal once the number of points is large enough. Our aim is to…",
+   "date": "2026-12-04",
+   "author": "Antonio Laface"
   },
   {
-   "title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes",
-   "link": "https://arxiv.org/abs/2612.06115v1",
-   "abs": "We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for…",
-   "date": "2026-12-03",
-   "author": "Sergey Mozgovoy"
+   "title": "Thom-Sebastiani sums for fiber products of matrix factorizations and the gluing of toric Landau-Ginzburg models",
+   "link": "https://arxiv.org/abs/2612.07607v1",
+   "abs": "We compare the matrix factorization category of a potential restricted to a fiber product $X \\times_Z Y$ with that of the Thom-Sebastiani sum on $X \\times Y$: when the sum splits formally along the critical points with…",
+   "date": "2026-12-04",
+   "author": "Victor Ibrahim Santos El Adji"
   }
  ],
  "分析": [
   {
-   "title": "Further results on everywhere divergent Fourier series",
-   "link": "https://arxiv.org/abs/2612.06220v1",
-   "abs": "Let a function $\\varphi\\colon[0,\\infty)\\to[0,\\infty)$ and a sequence $ψ(m)$ be such that $\\varphi(u)/u$ is nondecreasing, $ψ(m)\\geq1$ and $\\varphi(m)ψ(m)=o(m\\sqrt{\\log m})$ as $m\\to\\infty$. We show that there exists…",
-   "date": "2026-12-03",
-   "author": "Mikhail R. Gabdullin"
+   "title": "Sharp $L^9$ and high-amplitude $L^8$ estimates for two-dimensional cubic Weyl sums with general coefficients",
+   "link": "https://arxiv.org/abs/2612.07774v1",
+   "abs": "We develop a Fourier restriction approach to cubic Weyl sums that exploits arithmetic features of the frequencies beyond their curvature. We prove sharp ninth-moment estimates for arbitrary complex coefficients, with…",
+   "date": "2026-12-04",
+   "author": "Dominique Maldague"
   },
   {
-   "title": "Odd PT-symmetric oscillators: counting and reality of the spectrum through cross-ratios",
-   "link": "https://arxiv.org/abs/2612.06010v1",
-   "abs": "We study the non-self-adjoint operator $P_n = -\\partial_x^2 + i\\,x^{2n+1}$ on $L^2(\\mathbb{R})$. K. C. Shin showed that its eigenvalues are real. We prove that they are algebraically simple, and that the argument of a…",
-   "date": "2026-12-03",
-   "author": "Thierry Ramond"
+   "title": "The manufacture of examples III: algorithms for identifying classical orthogonal polynomials",
+   "link": "https://arxiv.org/abs/2612.07617v1",
+   "abs": "Given only the three-term recurrence coefficients of an orthogonal polynomial family, we seek a map $X$ and a Pearson pair $(φ,ψ)$ for which its functional is classical. We first recover candidates. For ordinary…",
+   "date": "2026-12-04",
+   "author": "G. Gordillo-Núñez"
   },
   {
-   "title": "An inversion formula for the Lambert series of $\\log^k(n)$, a mean-value theorem, and the Mittag-Leffler function $E_{2,b}(z)$",
-   "link": "https://arxiv.org/abs/2612.05967v1",
-   "abs": "A non-modular inversion formula for the Lambert series $\\sum\\limits_{n=1}^{\\infty}\\displaystyle\\frac{\\log^k(n)}{e^{ny}-1}$ is derived for any $k\\in\\mathbb{N}\\cup\\{0\\}$. It transforms the sum into an infinite series…",
-   "date": "2026-12-03",
-   "author": "Shashank Chorge"
+   "title": "Local smoothing estimates for the wave equation on hyperbolic spaces",
+   "link": "https://arxiv.org/abs/2612.07316v1",
+   "abs": "Let $\\mathbb H^n$ $(n\\geq 2)$ be the $n$-dimensional hyperbolic space and $Δ_{\\mathbb H^n}$ be the Laplace--Beltrami operator on $\\mathbb H^n$. Suppose $u=u(t,\\cdot)$ is the solution to the wave equation…",
+   "date": "2026-12-04",
+   "author": "Yunxiang Wang"
   },
   {
-   "title": "An iterated logarithm in sharp lower $L^p$ estimates for the vertical Poisson $g$-function",
-   "link": "https://arxiv.org/abs/2612.05950v1",
-   "abs": "Motivated by our work on one-parameter and Zygmund area functions (arXiv:2611.39248), we study the vertical Poisson $g$-function through cones of shrinking aperture. In dimensions $n=1,2,3$, the best constant in…",
-   "date": "2026-12-03",
-   "author": "Ji Li"
+   "title": "Optimal Killing and Quasi-Stationarity for Exceptional Hermite Diffusions",
+   "link": "https://arxiv.org/abs/2612.07276v1",
+   "abs": "We study rational extensions of the Ornstein-Uhlenbeck process with killing associated with exceptional Hermite polynomials indexed by $F=\\{\\ell,\\ell+1\\}$. Writing the zeroth-order coefficient of the exceptional…",
+   "date": "2026-12-04",
+   "author": "Manuel Domínguez de la Iglesia"
   },
   {
-   "title": "CNED sets and Sobolev removability",
-   "link": "https://arxiv.org/abs/2612.05424v1",
-   "abs": "We prove that a compact set in $\\mathbb R^n$ is removable for continuous $W^{1,n}$ functions if and only if it is countably negligible for extremal distances (CNED). This gives an affirmative answer to a problem posed…",
+   "title": "On metric properties of Heisenberg continued fractions in $\\mathbb{R}^3$",
+   "link": "https://arxiv.org/abs/2612.06576v1",
+   "abs": "We show that the set of points in the Heisenberg group with continued fraction coefficients $γ_i$ satisfying $\\lim_{n \\to \\infty} \\|γ_n\\| = \\infty$ has Hausdorff dimension equal to half that of the ambient space. This…",
    "date": "2026-12-03",
-   "author": "Dimitrios Ntalampekos"
+   "author": "Alexander Burch"
   }
  ],
  "概率与统计": [
   {
-   "title": "From the Parasymmetric to the Half-Space Airy Sheet",
-   "link": "https://arxiv.org/abs/2612.06261v1",
-   "abs": "In this work, we show that the half-space Airy sheet at the critical boundary parameter is a measurable function of an extended full-space Airy sheet. Furthermore, we construct a measurable bijection between a coupled…",
-   "date": "2026-12-03",
-   "author": "Fardin Syed"
+   "title": "The 1:2:3 scaling relation for SOS level lines",
+   "link": "https://arxiv.org/abs/2612.07964v1",
+   "abs": "We study the $(2+1)$D Solid-on-Solid (SOS) model above a hard wall in a box of side length $L$ and zero boundary conditions. This is a classical integer-valued random surface model for the formation of crystals. The…",
+   "date": "2026-12-04",
+   "author": "Joseph Chen"
   },
   {
-   "title": "Well-posedness and particle approximation for a stochastic heat equation with density-dependent branching noise",
-   "link": "https://arxiv.org/abs/2612.06210v1",
-   "abs": "We establish existence and uniqueness in law of nonnegative weak solutions to the stochastic heat equation \\[ \\partial_t u=\\frac12\\partial_{xx}u+\\sqrt{uG(x,u)}\\,\\dot W \\] on $\\mathbb{R}$, where $\\dot W$ is space-time…",
-   "date": "2026-12-03",
-   "author": "Pei-Sen Li"
+   "title": "Loop percolation on the complete graph: 5 killing regimes",
+   "link": "https://arxiv.org/abs/2612.07847v1",
+   "abs": "We consider percolation on the complete graph $K_n$ induced by the Poisson ensemble of loops with killing parameter $κ_{n,β,γ}=β/(n-1)^γ$. For any values of the parameters, we determine the joint limiting distribution…",
+   "date": "2026-12-04",
+   "author": "Luca Makowiec"
   },
   {
-   "title": "Flow-based Slice Sampling",
-   "link": "https://arxiv.org/abs/2612.06030v1",
-   "abs": "We consider slice sampling for approximate sampling from probability distributions that are known only up to a normalizing constant, as they occur, for instance, in Bayesian inference. In slice sampling we need to draw…",
-   "date": "2026-12-03",
-   "author": "Anne Gierich"
+   "title": "(Convex) order restored: Gatheral conjecture in uncorrelated models",
+   "link": "https://arxiv.org/abs/2612.07824v1",
+   "abs": "In this work we consider the Gatheral conjecture for uncorrelated stochastic volatility models, namely the models in which the variance process is independent of the spot Brownian motion. For these models the implied…",
+   "date": "2026-12-04",
+   "author": "Vladimir Lucic"
   },
   {
-   "title": "Sharp Berry-Esseen bounds for weakly dependent sums under Bartlett studentization",
-   "link": "https://arxiv.org/abs/2612.05957v1",
-   "abs": "In this paper, we study normal approximation for sums of centered, weakly dependent random variables studentized by the Bartlett variance estimator, allowing for nonstationarity and two-sided dependence. Suppose that…",
-   "date": "2026-12-03",
-   "author": "Zhi-Jun Cai"
+   "title": "Vietoris-Rips complexes on distorted distances",
+   "link": "https://arxiv.org/abs/2612.07813v1",
+   "abs": "We introduce and analyze a simple distortion model where the distances $δ$ between any pair of points is independently replaced with a value in $[(1-σ)δ,(1+σ)δ]$, with fixed $σ\\in[0,1]$. We consider the Vietoris-Rips…",
+   "date": "2026-12-04",
+   "author": "Mihyun Kang"
   },
   {
-   "title": "Limit-Cycle Statistics on GFF/GMC-Driven Random Surfaces",
-   "link": "https://arxiv.org/abs/2612.05944v1",
-   "abs": "For an overdamped particle on annular graphs with Gaussian or Liouville slopes, we obtain local-time limits for cycle-counting measures in the Gaussian and weak-amplitude subcritical Liouville regimes. For…",
-   "date": "2026-12-03",
-   "author": "Chunhao Cai"
+   "title": "Capacity of dreaming Hopfield dynamics -- an RDT view",
+   "link": "https://arxiv.org/abs/2612.07754v1",
+   "abs": "In [29], Hopfield introduced auto-associative memories and famously predicted that the memory retrieval capacity -- the ratio of the number of reliably stored random binary patterns, $m$, and their length, $n$…",
+   "date": "2026-12-04",
+   "author": "Mihailo Stojnic"
   }
  ],
  "组合与图论": [
   {
-   "title": "Regularity of intermediate ideals between powers of edge ideals",
-   "link": "https://arxiv.org/abs/2612.06271v1",
-   "abs": "Minh and Vu conjectured that adjoining minimal generators of the symbolic power $I^{(q)}$ to the power $I^q$ of an edge ideal $I$ does not change the Castelnuovo--Mumford regularity. We disprove this conjecture: the…",
-   "date": "2026-12-03",
-   "author": "L. A. Dupont García"
+   "title": "Using a new class of group closure on the Cayley Isomorphism problem",
+   "link": "https://arxiv.org/abs/2612.07956v1",
+   "abs": "We use the class of $5/2$-groups to solve the Cayley Isomorphism problem for several important families of groups. This class of permutation groups, previously introduced by the first author, was inspired by the class…",
+   "date": "2026-12-04",
+   "author": "Ted Dobson"
   },
   {
-   "title": "Lexicographic amplification for directed hypergraphs",
-   "link": "https://arxiv.org/abs/2612.06264v1",
-   "abs": "An $r$-digraph consists of finitely many vertices and arcs, where each arc is an ordered $r$-tuple of pairwise distinct vertices. We prove an amplification theorem for $r$-digraphs, asserting (roughly) that for every…",
-   "date": "2026-12-03",
-   "author": "Sepehr Hajebi"
+   "title": "A sharp bound on congruence density in finite lattice extensions",
+   "link": "https://arxiv.org/abs/2612.07944v1",
+   "abs": "The congruence density}of a finite lattice of order $n$ is its number of congruences divided by $2^{n-1}$. Let $S$ be a sublattice of a finite lattice $L$. Let $d$ be the larger of the increases from $S$ to $L$ in the…",
+   "date": "2026-12-04",
+   "author": "George Grätzer"
   },
   {
-   "title": "On the Ramsey number of the Petersen graph",
-   "link": "https://arxiv.org/abs/2612.06228v1",
-   "abs": "We prove that the Ramsey number of the Petersen graph is at least 22. This improves on the previously best-known lower bound of 19, due to Harborth and Krause from 2006. To establish our lower bound, we prove that the…",
-   "date": "2026-12-03",
-   "author": "Dermot McCarthy"
+   "title": "Restricted sums in the prime affine plane and rank-two Property D",
+   "link": "https://arxiv.org/abs/2612.07936v1",
+   "abs": "We prove Gao's rank-two Property D conjecture for every $n\\ge2$. A sequence of $4n-4$ elements of $(\\mathbb Z/n\\mathbb Z)^2$ with no $n$-term zero sum consists of four distinct elements, each repeated $n-1$ times. For…",
+   "date": "2026-12-04",
+   "author": "Mingchang Liu"
   },
   {
-   "title": "Asymptotically Tight Bound for Traceability Codes of General Strength",
-   "link": "https://arxiv.org/abs/2612.06173v1",
-   "abs": "A $t$-traceability code identifies a member of any coalition of at most $t$ users by comparing its codewords with a descendant of the coalition. Blackburn, Etzion and Ng asked whether a $q$-ary code of this kind, of…",
-   "date": "2026-12-03",
-   "author": "Hong-Bin Chen"
+   "title": "Which finite lattice extensions preserve congruence density?",
+   "link": "https://arxiv.org/abs/2612.07935v1",
+   "abs": "The congruence density of a finite lattice of order $n$ is its number of congruences divided by $2^{n-1}$. Let $S$ be a sublattice of a finite lattice $L$. We prove that the two densities are equal if and only if every…",
+   "date": "2026-12-04",
+   "author": "George Grätzer"
   },
   {
-   "title": "The nonnegative inverse eigenvalue problem of order four via invariant quadrilaterals",
-   "link": "https://arxiv.org/abs/2612.06145v1",
-   "abs": "We give a new constructive proof of the known solution of the nonnegative inverse eigenvalue problem (NIEP) for $n=4$. It decides which lists of four complex numbers occur as spectra of nonnegative $4\\times4$ matrices…",
-   "date": "2026-12-03",
-   "author": "Brecht Verbeken"
+   "title": "The number of labeled partial orders and topologies on 20 points",
+   "link": "https://arxiv.org/abs/2612.07927v1",
+   "abs": "The number of labeled partial orders, or equivalently labeled $T_0$ topologies, on a set of twenty points is $P(20)=2318349898859360533546006682188851320190219$. The Stirling transform gives…",
+   "date": "2026-12-04",
+   "author": "Rafael Ayala"
   }
  ],
  "线性代数": [
   {
-   "title": "Pointed Hopf algebras over non-abelian groups with decomposable braidings, II",
-   "link": "https://arxiv.org/abs/2612.06253v1",
-   "abs": "We describe all finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding is one of two Yetter-Drinfeld modules related by the Weyl groupoid; each of them decomposes as the sum of two…",
-   "date": "2026-12-03",
-   "author": "Iván Angiono"
+   "title": "Generalized Electrical Lie Algebras and Model Wonderful Varieties",
+   "link": "https://arxiv.org/abs/2612.07548v1",
+   "abs": "For each finite-dimensional complex simple Lie algebra $\\mathfrak g$, we realize the generalized electrical Lie algebras of edge type with arbitrary edge parameters as Lie subalgebras of $\\mathfrak g$. In simply laced…",
+   "date": "2026-12-04",
+   "author": "Zhenyu Zhou"
   },
   {
-   "title": "The nonnegative inverse eigenvalue problem of order four via invariant quadrilaterals",
-   "link": "https://arxiv.org/abs/2612.06145v1",
-   "abs": "We give a new constructive proof of the known solution of the nonnegative inverse eigenvalue problem (NIEP) for $n=4$. It decides which lists of four complex numbers occur as spectra of nonnegative $4\\times4$ matrices…",
-   "date": "2026-12-03",
-   "author": "Brecht Verbeken"
+   "title": "Asymptotic L'vov-Kaplansky conjecture",
+   "link": "https://arxiv.org/abs/2612.07291v1",
+   "abs": "For every $d \\in \\mathbb{N}$ there is an integer $N_d$ such that for every nonzero multilinear polynomial $f$ of degree $d$, its image $f(M_n(\\mathbb{C}))$ is a vector space for every $n \\geq N_d$.",
+   "date": "2026-12-04",
+   "author": "Daniel Vitas"
   },
   {
-   "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
-   "link": "https://arxiv.org/abs/2612.06084v1",
-   "abs": "An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this…",
-   "date": "2026-12-03",
-   "author": "Malik Amir"
+   "title": "Auxiliary spectral coalescence and reciprocal singularities for the modified Camassa--Holm equation with self-consistent sources",
+   "link": "https://arxiv.org/abs/2612.07210v1",
+   "abs": "Under the reciprocal map $x_y=1/m$, the momentum of the modified Camassa--Holm (mCH) equation becomes the inverse Jacobian of the physical coordinate. To understand how explicit solutions lose smoothness, we ask a…",
+   "date": "2026-12-04",
+   "author": "Yanhui Bi"
   },
   {
-   "title": "Matrices over common meadows",
-   "link": "https://arxiv.org/abs/2612.06058v1",
-   "abs": "Common meadows are commutative and associative structures with two operations (addition and multiplication) with additive and multiplicative identities and for which inverses are total. The inverse of zero in a common…",
-   "date": "2026-12-03",
-   "author": "João Dias"
+   "title": "Flat left-invariant pseudo-Riemannian metrics of index 3 on nilpotent Lie groups",
+   "link": "https://arxiv.org/abs/2612.07073v1",
+   "abs": "Flat left-invariant pseudo-Riemannian metrics of index $s$ on simply connected nilpotent Lie groups correspond to simply transitive isometric actions of nilpotent groups on the pseudo-Euclidean space…",
+   "date": "2026-12-04",
+   "author": "Sofiane Bouarroudj"
   },
   {
-   "title": "Division algebras of degree 5 are cyclic",
-   "link": "https://arxiv.org/abs/2612.05994v1",
-   "abs": "We prove that every central division algebra of degree 5 is cyclic. More precisely, we construct a noncentral element whose fifth power is central, which is sufficient by Albert's cyclicity criterion.",
-   "date": "2026-12-03",
-   "author": "Pieter Belmans"
+   "title": "Globalization of partial Hopf actions in braided monoidal categories",
+   "link": "https://arxiv.org/abs/2612.06807v1",
+   "abs": "We prove that, in a braided monoidal category that is abelian and left closed, every partial action of a Hopf algebra $H$ on an algebra $A$ has a minimal enveloping action, which is unique up to a unique isomorphism and…",
+   "date": "2026-12-04",
+   "author": "Fabio Calderón"
   }
  ],
  "拓扑学": [
   {
-   "title": "TEMPLE: Coarse and Uniform Local Linear Embeddings of Persistence Measures, and Which Windows Detect a Difference",
-   "link": "https://arxiv.org/abs/2612.06154v1",
-   "abs": "When two populations of persistence diagrams differ, where do they differ? In cosmological halo catalogs much of the difference lies in the collective behavior of thousands of short-lived features. Populations are…",
-   "date": "2026-12-03",
-   "author": "Pramita Bagchi"
+   "title": "The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again",
+   "link": "https://arxiv.org/abs/2612.07924v1",
+   "abs": "Brunerie's number is the integer $n$ such that $π_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/n\\mathbb{Z}$. In homotopy type theory it is defined, up to sign, as the image under an isomorphism $π_3(\\mathbb{S}^2)\\cong\\mathbb{Z}$ of…",
+   "date": "2026-12-04",
+   "author": "Pierre Cagne"
   },
   {
-   "title": "$KO$-theory of associated partial flag bundles",
-   "link": "https://arxiv.org/abs/2612.06125v1",
-   "abs": "We study the $KO$-groups of complex and quaternionic partial flag bundles associated to vector bundles. For $\\boldsymbolν=(n_1, \\ldots, n_\\ell),$ let $\\mathbb CG(\\boldsymbolν)$ denote the complex partial flag manifold…",
-   "date": "2026-12-03",
-   "author": "Manas Mandal"
+   "title": "Vietoris-Rips complexes on distorted distances",
+   "link": "https://arxiv.org/abs/2612.07813v1",
+   "abs": "We introduce and analyze a simple distortion model where the distances $δ$ between any pair of points is independently replaced with a value in $[(1-σ)δ,(1+σ)δ]$, with fixed $σ\\in[0,1]$. We consider the Vietoris-Rips…",
+   "date": "2026-12-04",
+   "author": "Mihyun Kang"
   },
   {
-   "title": "Remaking left-to-right barcode reductions",
-   "link": "https://arxiv.org/abs/2612.06099v1",
-   "abs": "Given a (co)boundary matrix, there are common reduction procedures that produce the barcode of its underlying filtration via matrix reduction. These procedures are each well-suited for different contexts, but the…",
-   "date": "2026-12-03",
-   "author": "Jake Cordes"
+   "title": "Geometric cochains and cubical cochains: on a conjecture of Friedman, Medina-Mardones and Sinha",
+   "link": "https://arxiv.org/abs/2612.07649v1",
+   "abs": "Let $M$ be a second countable smooth manifold without boundary and let $X$ be a smooth cubulation of $M$. Friedman, Medina-Mardones and Sinha constructed an intersection map $I$ from the cohomology of geometric cochains…",
+   "date": "2026-12-04",
+   "author": "Hao Yu"
   },
   {
-   "title": "An Optimal Algorithm for Computing Minimal Homology Presentation and Resolution in $2$-parameter",
-   "link": "https://arxiv.org/abs/2612.05934v1",
-   "abs": "Algorithms for computing minimal homology presentations from input chain complexes in $2$-parameter are known to run in cubic time $O(n^3)$, where $n$ is the largest rank of the input free chain modules in three…",
-   "date": "2026-12-03",
-   "author": "Tamal K. Dey"
+   "title": "Chow Quotient in Toric Topology",
+   "link": "https://arxiv.org/abs/2612.07402v1",
+   "abs": "We construct the Buchstaber--Terzić orbit space model for the action of the compact torus $T^n = (S^1)^n$ on a nonsingular projective variety $X\\subseteq \\mathbb{C}P^N$ that arises from an action of the algebraic torus…",
+   "date": "2026-12-04",
+   "author": "Matvey A. Sergeev"
   },
   {
-   "title": "The Complexity of Computing Homology and Homotopy Groups of Finite Topological Spaces",
-   "link": "https://arxiv.org/abs/2612.05892v1",
-   "abs": "We study the complexity of computing the homology and homotopy groups of finite topological spaces, which are equivalent to preorders or, in the $T_0$ case, to posets. Given the Hasse diagram of a poset $P$ and a degree…",
-   "date": "2026-12-03",
-   "author": "Florian Russold"
+   "title": "How far is a complex from admitting a perfect discrete Morse function?",
+   "link": "https://arxiv.org/abs/2612.07313v1",
+   "abs": "A perfect discrete Morse function on a complex has as few critical cells as its homology allows. We introduce the \\emph{Morse height} of a Lefschetz complex: the minimal number of successive combinatorial gradients…",
+   "date": "2026-12-04",
+   "author": "Bartosz Furmanek"
   }
  ],
  "复分析": [
   {
-   "title": "On Gabriel's convexity theorem and zeros in the extended Selberg class",
-   "link": "https://arxiv.org/abs/2612.06113v1",
-   "abs": "We prove a weighted analogue of Gabriel's convexity theorem and some consequences for the extended Selberg class in connection with the Lindelöf hypothesis. In particular, under the zero-density hypothesis of Bombieri…",
-   "date": "2026-12-03",
-   "author": "Kevin Smith"
+   "title": "Quasicircles are not Julia sets in higher dimensions, but line segments are",
+   "link": "https://arxiv.org/abs/2612.07897v1",
+   "abs": "We show that if the Julia set of a uniformly quasiregular map of $\\mathbb{S}^n$, $n\\ge3$, is a topological circle $C$, then no subarc of $C$ is of bounded turning, that is, $C$ contains no quasi-arc. Consequently no…",
+   "date": "2026-12-04",
+   "author": "Alastair N. Fletcher"
   },
   {
-   "title": "Transboundary modulus for general exponents I: potential function",
-   "link": "https://arxiv.org/abs/2612.05858v1",
-   "abs": "We study the transboundary $(p,q)$-modulus $\\operatorname{mod}_{p,q}(Γ)$, introduced by Schramm when $p=q=2$, in the general setting $1<p,q<\\infty$. Here, $Γ$ is a family of paths in the quotient space associated to a…",
-   "date": "2026-12-03",
-   "author": "Susanna Heikkilä"
+   "title": "Geometric Convolution Product",
+   "link": "https://arxiv.org/abs/2612.07845v1",
+   "abs": "We give a geometric construction of the convolution product for Riemann surfaces and holomorphic functions, providing a global and invariant generalisation of the ordinary convolution product. A pair of Riemann surfaces…",
+   "date": "2026-12-04",
+   "author": "Nikita Nikolaev"
   },
   {
-   "title": "CNED sets and Sobolev removability",
-   "link": "https://arxiv.org/abs/2612.05424v1",
-   "abs": "We prove that a compact set in $\\mathbb R^n$ is removable for continuous $W^{1,n}$ functions if and only if it is countably negligible for extremal distances (CNED). This gives an affirmative answer to a problem posed…",
-   "date": "2026-12-03",
-   "author": "Dimitrios Ntalampekos"
+   "title": "Degree and Support Size for Polynomials - Part II: Lorentz Sequence Spaces",
+   "link": "https://arxiv.org/abs/2612.07713v1",
+   "abs": "We compare two notions of degree for analytic polynomials on finite-dimensional Lorentz sequence spaces $\\ell_{r,s}^n$: the ordinary degree of a monomial and the number of its active coordinates (support size). We…",
+   "date": "2026-12-04",
+   "author": "Andreas Defant"
   },
   {
-   "title": "Fractional Volterra-type operators from weighted Bergman spaces to Hardy spaces",
-   "link": "https://arxiv.org/abs/2612.05043v1",
-   "abs": "Let $μ$ be a radial doubling weight on the unit disk $\\mathbb{D}$, and let $g\\in\\mathcal H(\\mathbb{D})$. We study the fractional Volterra-type operator $V_{μ,g}:A^p_α\\to H^q$. For all $0 -1$, we characterize when…",
-   "date": "2026-12-03",
-   "author": "Yanan Ding"
+   "title": "Degree and Support Size for Polynomials - Part I: $\\ell_p$-Spaces",
+   "link": "https://arxiv.org/abs/2612.07702v1",
+   "abs": "We study two natural classes of polynomials: those of total degree at most $d$ and those whose monomials involve at most $d$ distinct variables. We show that, on every finite-dimensional complex Banach lattice, the Bohr…",
+   "date": "2026-12-04",
+   "author": "Andreas Defant"
   },
   {
-   "title": "Plurisubharmonic functions and pseudoconcavity on complex solvmanifolds",
-   "link": "https://arxiv.org/abs/2612.04746v1",
-   "abs": "Let $Γ$ be a discrete subgroup of a simply connected complex solvable Lie group $G$, and put $X=G/Γ$. We study plurisubharmonic functions and pseudoconcavity in the sense of Andreotti on $X$. We consider…",
-   "date": "2026-12-02",
-   "author": "Raheel Farooki"
+   "title": "Structure and Sharp Growth Bounds for Convex Harmonic Mappings",
+   "link": "https://arxiv.org/abs/2612.07351v1",
+   "abs": "We investigate the structure of the class $\\mathcal{K}_H^0$ of normalized, orientation-preserving harmonic mappings of the unit disk onto convex domains. We establish new results that reveal unexpected connections…",
+   "date": "2026-12-04",
+   "author": "Iason Efraimidis"
   }
  ],
  "微分方程": [
   {
-   "title": "On the Neumann problem for the $k$-Hessian equation in uniformly convex domains",
-   "link": "https://arxiv.org/abs/2612.06290v1",
-   "abs": "In this paper, we solve the Neumann and Robin problems for the $k$-Hessian equation, $3\\leq k\\leq n-1$, in bounded uniformly convex $C^{2,1}$ domains $Ω$ with $C^{1,1}$ boundary values. For each positive density…",
-   "date": "2026-12-03",
-   "author": "Yasheng Lyu"
+   "title": "Sharp exhaustive Lipschitz stability for a linearized Calderón problem",
+   "link": "https://arxiv.org/abs/2612.07951v1",
+   "abs": "We prove sharp Lipschitz stability for a two-dimensional linearized Calderón problem at the unit conductivity, with the Neumann-to-Dirichlet data measured in the Hilbert-Schmidt norm. On the unit disk, for every…",
+   "date": "2026-12-04",
+   "author": "Henrik Garde"
   },
   {
-   "title": "Sharp Hölder estimates for $p$-Laplace type equations with measure data",
-   "link": "https://arxiv.org/abs/2612.06270v1",
-   "abs": "We show that local energy solutions of scalar equations of $p$-Laplacian type, with measurable coefficients and signed Radon measure data, are locally Hölder continuous for $p>n\\geq2$, with the same exponent as the…",
-   "date": "2026-12-03",
-   "author": "Paolo Baroni"
+   "title": "Asymptotic Stability of Stationary Solutions of a Drift-Diffusion System for Electrical Discharge in MEMS Micro-Gaps",
+   "link": "https://arxiv.org/abs/2612.07893v1",
+   "abs": "We study the stability of steady states of a drift-diffusion-Poisson model for electrical discharge in MEMS micro-gaps, with Townsend ionisation and attachment. For steady states with bounded densities and field, small…",
+   "date": "2026-12-04",
+   "author": "Runan He"
   },
   {
-   "title": "Minkowski inequality for surfaces",
-   "link": "https://arxiv.org/abs/2612.06212v1",
-   "abs": "We prove that every smooth closed embedded surface $Σ\\subset\\mathbb R^3$, of arbitrary genus and possibly disconnected, satisfies $\\bigl(\\int_Σ|H|\\,dA\\bigr)^2-16π|Σ|\\ge\\bigl(\\int_ΣH^-\\,dA\\bigr)^2$, where $H$ is the mean…",
-   "date": "2026-12-03",
-   "author": "Junfang Li"
+   "title": "On an inverse boundary value problem for the weighted $p$-Laplace equation",
+   "link": "https://arxiv.org/abs/2612.07881v1",
+   "abs": "We prove that the Dirichlet-to-Neumann map determines a smooth positive weight in the weighted $p$-Laplace equation on a smooth bounded domain in dimensions $n\\ge3$, for fixed $1<p<\\infty$, $p\\ne2$. We also prove…",
+   "date": "2026-12-04",
+   "author": "Dong Qiu"
   },
   {
-   "title": "Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies",
-   "link": "https://arxiv.org/abs/2612.06193v1",
-   "abs": "We present an Aiyagari-Bewley-Huggett framework to study single-asset heterogeneous-agent economies in continuous time. For a general class of models without aggregate uncertainty, we establish the existence of…",
-   "date": "2026-12-03",
-   "author": "Fabian Höfer"
+   "title": "Wong--Zakai Approximation and Support Theorem for the Stochastic Landau--Lifshitz--Baryakhtar Equation with Spin Torque",
+   "link": "https://arxiv.org/abs/2612.07851v1",
+   "abs": "The Landau--Lifshitz--Baryakhtar (LLBar) equation extends the Landau--Lifshitz--Gilbert and Landau--Lifshitz--Bloch equations. It allows the magnetisation length to vary, which is important at elevated temperatures, and…",
+   "date": "2026-12-04",
+   "author": "Utpal Manna"
   },
   {
-   "title": "Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D",
-   "link": "https://arxiv.org/abs/2612.06146v1",
-   "abs": "We study the recovery of a two-dimensional stiffness tensor from its slowness surface. A cubic polynomial characterizes tensors admitting two perpendicular reflection symmetries, known as orthotropic tensors. For…",
-   "date": "2026-12-03",
-   "author": "Antonio Cocan"
+   "title": "Gramian-Induced Fredholm Transformations for Boundary Feedback: Linearized Kuramoto--Sivashinsky Equation",
+   "link": "https://arxiv.org/abs/2612.07819v1",
+   "abs": "We study boundary feedback for a hinged linearized Kuramoto--Sivashinsky equation with a single boundary moment actuator, aiming to realize an exact change of the differential generator so that the closed-loop operator…",
+   "date": "2026-12-04",
+   "author": "Ionut Munteanu"
   }
  ],
  "博弈论": [
   {
-   "title": "Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
-   "link": "https://arxiv.org/abs/2612.06278v1",
-   "abs": "Minimizing the pointwise maximum of a finite family of strongly convex and smooth functions is a central problem in nonsmooth optimization and worst-case machine learning. Existing first-order approaches face a…",
-   "date": "2026-12-03",
-   "author": "Majid E. Abbasov"
+   "title": "Fredholm Backstepping for the Linearized Cahn--Hilliard--Navier--Stokes Channel",
+   "link": "https://arxiv.org/abs/2612.07808v1",
+   "abs": "We consider a coupled parabolic system in a two-dimensional channel: the incompressible Navier--Stokes equations and a fourth-order Cahn--Hilliard equation. The problem is to assign an arbitrary decay rate by boundary…",
+   "date": "2026-12-04",
+   "author": "Miroslav Krstic"
   },
   {
-   "title": "Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies",
-   "link": "https://arxiv.org/abs/2612.06193v1",
-   "abs": "We present an Aiyagari-Bewley-Huggett framework to study single-asset heterogeneous-agent economies in continuous time. For a general class of models without aggregate uncertainty, we establish the existence of…",
-   "date": "2026-12-03",
-   "author": "Fabian Höfer"
+   "title": "Maximum principle for mean-field forward-backward stochastic systems with jumps under model uncertainty",
+   "link": "https://arxiv.org/abs/2612.07736v1",
+   "abs": "In this paper we investigate mean-field optimal control problems under model uncertainty, where the controlled system is described by mean-field forward-backward stochastic differential equations (FBSDEs) with jumps…",
+   "date": "2026-12-04",
+   "author": "Juan Li"
   },
   {
-   "title": "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems",
-   "link": "https://arxiv.org/abs/2612.06175v1",
-   "abs": "Two-dimensional (2D) polygonal tiling presents challenging optimization tasks due to the combinatorial explosion of valid arrangements. We introduce a mixed-integer second-order cone programming (MI-SOCP) framework that…",
-   "date": "2026-12-03",
-   "author": "Yossi Daniel"
+   "title": "Decomposition for Binary Quadratic Problems: Combining Exact and Quantum Methods",
+   "link": "https://arxiv.org/abs/2612.07700v1",
+   "abs": "Binary Quadratic Problems (BQP) are a class of combinatorial optimization problems that involve minimizing or maximizing a quadratic objective function with binary variables. BQP are often constrained by additional…",
+   "date": "2026-12-04",
+   "author": "Baptiste Deshayes"
   },
   {
-   "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
-   "link": "https://arxiv.org/abs/2612.06084v1",
-   "abs": "An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this…",
-   "date": "2026-12-03",
-   "author": "Malik Amir"
+   "title": "Monotone Inclusions with Weakly Monotone Operators: Long-Time Behavior of Stochastic Inertial Dynamics",
+   "link": "https://arxiv.org/abs/2612.07693v1",
+   "abs": "This work introduces and analyzes stochastic inertial forward-backward and stochastic inertial projected dynamical systems for solving monotone inclusion and variational inequality problems, respectively. For monotone…",
+   "date": "2026-12-04",
+   "author": "Niran Meher"
   },
   {
-   "title": "Rare Chance-Constrained Freeway Traffic Control via Large Deviation Approximations",
-   "link": "https://arxiv.org/abs/2612.05969v1",
-   "abs": "We develop a rare chance-constrained optimal control framework for freeway traffic modeled by a second-order partial differential equation coupled with a ramp queue. The framework maximizes traffic efficiency under…",
-   "date": "2026-12-03",
-   "author": "Rui Xu"
+   "title": "A multi-trajectory feasibility pump with shared-matrix batched PDLP on Ascend neural processing units",
+   "link": "https://arxiv.org/abs/2612.07691v1",
+   "abs": "The feasibility pump (FP) alternates integer rounding with linear programming (LP) projections onto the continuous relaxation. Exploring multiple trajectories from one root relaxation diversifies integer targets within…",
+   "date": "2026-12-04",
+   "author": "Longfei Wang"
   }
  ],
  "数理逻辑": [
   {
-   "title": "Matrices over common meadows",
-   "link": "https://arxiv.org/abs/2612.06058v1",
-   "abs": "Common meadows are commutative and associative structures with two operations (addition and multiplication) with additive and multiplicative identities and for which inverses are total. The inverse of zero in a common…",
-   "date": "2026-12-03",
-   "author": "João Dias"
+   "title": "The Euler Bracket and \\texorpdfstring{$\\Proj$}{Proj}",
+   "link": "https://arxiv.org/abs/2612.07590v1",
+   "abs": "The Euler bracket of a graded commutative algebra gives products in unequal degrees. We recover equal-degree products by cancellation against a lifted homogeneous element whose image is regular. For a standard graded…",
+   "date": "2026-12-04",
+   "author": "Geoffrey Mboya"
   },
   {
-   "title": "A categorical relationship between McCarthy algebras and Kleene lattices",
-   "link": "https://arxiv.org/abs/2612.05899v1",
-   "abs": "The 3-valued logics of Kleene and McCarthy are among the most widely used frameworks for reasoning about partial recursive predicates in theoretical computer science. From the perspective of algebraic logic, these…",
-   "date": "2026-12-03",
-   "author": "Davide Fazio"
+   "title": "Directed schemes of ideals and cardinal characteristics, II: the null additive ideal",
+   "link": "https://arxiv.org/abs/2612.07515v1",
+   "abs": "For each function $f\\in {}^ωω$ diverging to infinity, we construct a directed scheme of $σ$-ideals $\\vec{\\mathcal{N}}^f=\\langle\\mathcal{N}_I^f\\colon I\\in\\mathbb{I}\\rangle$ on the Cantor space whose intersection is the…",
+   "date": "2026-12-04",
+   "author": "Miguel A. Cardona"
   },
   {
-   "title": "The Settle proof assistant: we can formalise every lecture",
-   "link": "https://arxiv.org/abs/2612.05824v1",
-   "abs": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX).…",
-   "date": "2026-12-03",
-   "author": "Alexei Vernitski"
+   "title": "On the likelihood of likely intersections",
+   "link": "https://arxiv.org/abs/2612.07478v1",
+   "abs": "We study the occurrence of prescribed Mumford-Tate groups in algebraic families of abelian varieties. Let $V\\subset\\mathcal{A}_g$ be an irreducible Hodge-generic subvariety defined over a number field, and let $Z$ be a…",
+   "date": "2026-12-04",
+   "author": "Gregorio Baldi"
   },
   {
-   "title": "Understanding the Logic Behind Observed Processes",
-   "link": "https://arxiv.org/abs/2612.05777v1",
-   "abs": "Understanding complex processes requires more than tracing individual state transitions. It depends on recognizing how system states are coordinated and how qualitative changes emerge from systemic interactions. Many…",
-   "date": "2026-12-03",
-   "author": "Marcus Weber"
+   "title": "Mathias Forcing and Hyperfiniteness",
+   "link": "https://arxiv.org/abs/2612.07318v1",
+   "abs": "In recent years, Smythe introducted the equivalence of generics relation, which measures the complexity of separating generic extensions by distinct generic filters for a particular forcing. Hyperfiniteness is an…",
+   "date": "2026-12-04",
+   "author": "Ben-Zion Weltsch"
   },
   {
-   "title": "A proof-theoretic generalization of the Logic of Proofs to sequent calculus",
-   "link": "https://arxiv.org/abs/2612.05405v1",
-   "abs": "We introduce $\\mathsf{LGP(S4)}$, in which proof terms correspond to Gentzen-style sequent proofs, in contrast to Artemov's Logic of Proofs $\\mathsf{LP}$, whose proof terms we read as reflecting the structure of…",
-   "date": "2026-12-03",
-   "author": "Ren-June Wang"
+   "title": "Generalized Ultralimits and Their Applications in the Theory of Ultrafilters",
+   "link": "https://arxiv.org/abs/2612.07270v1",
+   "abs": "We give a model-theoretic definition of a generalized ultralimit and show that it has a set-theoretic description that does not use model-theoretic notions. Using this description, we generalize the previously obtained…",
+   "date": "2026-12-04",
+   "author": "Nikolai L. Polyakov"
   }
  ]
 };
