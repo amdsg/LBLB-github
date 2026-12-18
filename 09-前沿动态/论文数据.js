@@ -187,39 +187,39 @@ window.LBLB_PAPERS = {
  ],
  "组合与图论": [
   {
-   "title": "Prescribing color class sizes under an Ore-type degree condition",
-   "link": "https://arxiv.org/abs/2612.29071v1",
-   "abs": "We determine which lists of color class sizes can be prescribed for every $n$-vertex graph in which the degrees of the ends of each edge sum to at most $2k-1$. For $n=ks+m$ with $0\\leq m<k$, these are the lists of…",
+   "title": "Spectral discriminants and webs",
+   "link": "https://arxiv.org/abs/2612.29423v1",
+   "abs": "We study Chow--Lam forms and Hurwitz--Lam forms of positroid varieties. Our results give universal formulae for boundary hypersurfaces of positroid tiles, a problem at the heart of the study of the amplituhedron. We…",
    "date": "2026-12-17",
-   "author": "Jaehoon Kim"
+   "author": "Thomas Lam"
   },
   {
-   "title": "Serendipitous posets with small balance constants",
-   "link": "https://arxiv.org/abs/2612.29035v1",
-   "abs": "We show two results related to the search for posets with the lowest balance constant. First, we describe a poset that has the smallest balance constant on record among posets with 23 points and width 2; this disproves…",
+   "title": "The Weisfeiler--Leman dimension of strongly regular graphs",
+   "link": "https://arxiv.org/abs/2612.29404v1",
+   "abs": "We show that the Weisfeiler--Leman dimension of strongly regular graphs of order $n$ is $Θ(\\log n)$. Every strongly regular graph of order $n$ is identified by the $O(\\log n)$-dimensional Weisfeiler--Leman algorithm…",
    "date": "2026-12-17",
-   "author": "Eric Dolores-Cuenca"
+   "author": "Tomáš Novotný"
   },
   {
-   "title": "The Borsuk Problem for Subsets of the Vertices of the {-1, 0, 1}-Cube in Dimensions 7 and 8",
-   "link": "https://arxiv.org/abs/2612.29020v1",
-   "abs": "We show that the Borsuk conjecture holds for subsets of the vertices of the cube $\\{-1,0,1\\}^n$ in dimensions $7$ and $8$: every subset with at least two points can be partitioned into $n+1$ parts of smaller diameter.…",
+   "title": "Proof of the Weighted Permanent Conjecture",
+   "link": "https://arxiv.org/abs/2612.29378v1",
+   "abs": "We prove that an $r\\times n$ matrix over a field of characteristic zero contains an $r\\times r$ submatrix with nonzero permanent if, for every $1\\leq k\\leq r$, any $k$ rows together have nonzero entries in at least…",
    "date": "2026-12-17",
-   "author": "Igor Batmanov"
+   "author": "Hehui Wu"
   },
   {
-   "title": "Arc-disjoint Hamilton cycles and $k$-linkedness in digraphs of bounded independence number",
-   "link": "https://arxiv.org/abs/2612.29004v1",
-   "abs": "A directed analogue of the Chvátal--Erdős theorem is a well-known conjecture formulated by Jackson and Ordaz in [Discrete Mathematics 84 (1990), 241--254] (see also [European Journal of Combinatorics 33 (2012)…",
+   "title": "Distinct sums and arithmetic means of powers",
+   "link": "https://arxiv.org/abs/2612.29376v1",
+   "abs": "How large can a set $A\\subseteq\\{1^k,2^k,\\ldots,n^k\\}$ be if every $k$-term sum, with repetitions allowed, determines its summands up to permutation? For every fixed $k\\ge2$ we prove that any such $B_k$-set satisfies…",
    "date": "2026-12-17",
-   "author": "Jia Zhou"
+   "author": "André Hisatsuga"
   },
   {
-   "title": "An FPRAS for no-broken-circuit bases of matroids",
-   "link": "https://arxiv.org/abs/2612.28979v1",
-   "abs": "We show that the down-up walk on the no-broken-circuit bases of an ordered loopless matroid of rank $r$ has spectral gap $Ω(r^{-3})$. By self-reduction, this yields a fully polynomial randomised approximation scheme…",
+   "title": "Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes",
+   "link": "https://arxiv.org/abs/2612.29324v1",
+   "abs": "The classification of graphs is an important problem in both graph theory and quantum information. Graphs support a notion of local equivalence through local complementation, with the corresponding graph states in…",
    "date": "2026-12-17",
-   "author": "Heng Guo"
+   "author": "Lukas Haller"
   }
  ],
  "线性代数": [
