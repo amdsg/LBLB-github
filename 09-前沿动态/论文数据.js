@@ -150,39 +150,39 @@ window.LBLB_PAPERS = {
  ],
  "概率与统计": [
   {
+   "title": "Local Times of Optional Semimartingales",
+   "link": "https://arxiv.org/abs/2612.31344v1",
+   "abs": "Inspired by a series of papers by Ouknine on local times of semimartingales, we establish several identities and inequalities for the local times of optional làdlàg semimartingales in a filtration which is not…",
+   "date": "2026-12-18",
+   "author": "Siham Bouhadou"
+  },
+  {
+   "title": "Non-Existence of Strong Solutions to the 2D Stochastic Navier-Stokes Equations with No-Slip Boundary",
+   "link": "https://arxiv.org/abs/2612.31331v1",
+   "abs": "We prove that the two-dimensional stochastic Navier-Stokes equations with Stratonovich transport noise and no-slip boundary condition do not, in general, admit analytically strong solutions. For every non-zero noise…",
+   "date": "2026-12-18",
+   "author": "Daniel Goodair"
+  },
+  {
+   "title": "Hyperbolicity of one-sided minimizers for the noncompact Burgers equation with random kick forcing",
+   "link": "https://arxiv.org/abs/2612.31322v1",
+   "abs": "In the context of the inviscid Burgers equation with random kick forcing, we prove exponential convergence of one-sided minimizers of the Lagrangian action to each other in reverse time. We also prove positivity of the…",
+   "date": "2026-12-18",
+   "author": "Yuri Bakhtin"
+  },
+  {
+   "title": "Local geometry of large deviations near the origin of random walks in random environment",
+   "link": "https://arxiv.org/abs/2612.31284v1",
+   "abs": "We consider random walks in uniformly elliptic i.i.d. random environments on $\\mathbb Z^d$, $d\\ge2$. We establish that conical singularities at the origin of the large deviation rate functions, in the sense that their…",
+   "date": "2026-12-18",
+   "author": "Alejandro F. Ramírez"
+  },
+  {
    "title": "Explicit Moment Formulas for First-Exit Times of Continuous Markov Processes",
    "link": "https://arxiv.org/abs/2612.31176v1",
    "abs": "In this paper we study the first-passage time through a constant boundary and the first-exit time from a strip for one-dimensional Markov processes with continuous sample paths. We provide a general method to compute…",
    "date": "2026-12-18",
    "author": "Elvira Di Nardo"
-  },
-  {
-   "title": "A sharp dimension bound for the space of Lipschitz harmonic functions on a vertex-transitive graph",
-   "link": "https://arxiv.org/abs/2612.31164v1",
-   "abs": "Kleiner gave a new proof of Gromov's theorem on groups of polynomial growth by demonstrating directly that the space of Lipschitz harmonic functions on an infinite finitely generated group of polynomial growth contains…",
-   "date": "2026-12-18",
-   "author": "Sean Eberhard"
-  },
-  {
-   "title": "Pólya Grammars",
-   "link": "https://arxiv.org/abs/2612.31121v1",
-   "abs": "A Pólya grammar is a stochastic process that generates strings in the language of a given context-free grammar (CFG) and can predict the output of any consistent probabilistic context-free grammar (PCFG). This…",
-   "date": "2026-12-18",
-   "author": "Léon Bottou"
-  },
-  {
-   "title": "Minimax conditional distribution estimation under Kullback--Leibler loss",
-   "link": "https://arxiv.org/abs/2612.31097v1",
-   "abs": "We study the problem of estimating conditional distributions on a finite alphabet under the Kullback--Leibler loss and derive sharp non-asymptotic guarantees. Given independent observations drawn from an unknown joint…",
-   "date": "2026-12-18",
-   "author": "Sirine Louati"
-  },
-  {
-   "title": "Sharp Exponents under the Truncated Rotar Functional Sharp Non-Asymptotic Interpolation Exponents under the Truncated Rotar Functional",
-   "link": "https://arxiv.org/abs/2612.31053v1",
-   "abs": "We establish exact non-asymptotic comparison exponents $(α^*, β^*) = (1/4, 1/2)$ between the Kolmogorov distance $Δ(X, Z)$, the Wasserstein-1 distance $W_1(X, Z)$, and the truncated Rotar-type functional $κ_1(X)$ over…",
-   "date": "2026-12-18",
-   "author": "Tran Manh Tuong"
   }
  ],
  "组合与图论": [
