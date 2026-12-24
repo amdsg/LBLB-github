@@ -39,113 +39,113 @@ window.LBLB_PAPERS = {
  ],
  "几何": [
   {
-   "title": "From photonic crystal to differential geometry: metric-free discrete electrodynamics of a cylindrical fiber Bragg grating",
-   "link": "https://www.semanticscholar.org/paper/7c265d4a688b7b7b28430cc5112fed2b81e5fdbd",
-   "abs": "We discuss the geometric formulation of a cylindrical fiber Bragg grating in terms of the exterior algebra. First we write Maxwell equations in the premetric form and express the material relations as $G=Y\\star_g F$…",
-   "date": "2026-12-22",
-   "author": "Gökay Gökcan、Hasan Oguz 等 · arXiv:2612.37159"
+   "title": "Logarithmic Nagata Dimension and Almost Bi-Lipschitz Geometry",
+   "link": "https://arxiv.org/abs/2612.39755v1",
+   "abs": "We introduce logarithmic Nagata dimension as a dimension adapted to almost bi-Lipschitz geometry, allowing a polylogarithmic loss in the mesh bound defining Nagata dimension. It is invariant under almost bi-Lipschitz…",
+   "date": "2026-12-23",
+   "author": "Ryo Fukano"
   },
   {
-   "title": "On the Richness of Dynamics of Geodesic Flows on Nearly Round Spheres",
-   "link": "https://www.semanticscholar.org/paper/29cb85190de4e2a37566bc3599660ebcfd0fa7bd",
-   "abs": "Motivated by problems of metric entropy, it is proved that any near-identity smooth symplectic embedding of a disc in the plane is realised by a Poincaré map of a nearly round geodesic flow on the 2-sphere. More…",
-   "date": "2026-12-20",
-   "author": "Andrew Clarke · arXiv:2612.33427"
+   "title": "Tight examples for the Szemerédi--Trotter theorem",
+   "link": "https://arxiv.org/abs/2612.39750v1",
+   "abs": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be…",
+   "date": "2026-12-23",
+   "author": "József Solymosi"
   },
   {
-   "title": "Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry",
-   "link": "https://www.semanticscholar.org/paper/e6cb34b4f96906d395cb666ca21f7d44b5e3817d",
-   "abs": "Learning equivalence classes removes redundancy by identifying different realizations that represent the same input. Existing group-based equivalence methods accommodate redundant variation through a shared…",
-   "date": "2026-12-18",
-   "author": "Tai Hyoung Rhee、Chae-Hyeon Song 等 · arXiv:2612.30001"
+   "title": "Double spheres, measures of eccentricity, partial isometries and tripotents",
+   "link": "https://arxiv.org/abs/2612.39683v1",
+   "abs": "For a subset $M$ of the unit sphere $S_X$ of a Banach space $X$, let $\\mathrm{Sph}_X^2(M)=\\{x\\in S_X:\\|x-y\\|=2\\ \\forall y\\in M\\}$. We say that $X$ has the double sphere property if, for every $e\\in S_X$…",
+   "date": "2026-12-23",
+   "author": "Antonio M. Peralta"
   },
   {
-   "title": "Multiphysics Optimization for Magnetic Refrigeration -- Part 1: Coupled Model and Derivatives for the Active Magnetic Regenerator",
-   "link": "https://www.semanticscholar.org/paper/192bb67dc07464cdf8fcfc6be7cdc2fb3bab43db",
-   "abs": "Magnetic refrigeration is based on the magnetocaloric effect, which describes the temperature increase or decrease of a material upon magnetization or demagnetization. In practice, the magnetocaloric material is…",
-   "date": "2026-12-14",
-   "author": "Boian Balouchev、Yusuf T. Elbadry 等 · arXiv:2612.22107"
+   "title": "Cartesian grids and planar sublevel sets for mixed derivatives",
+   "link": "https://arxiv.org/abs/2612.39624v1",
+   "abs": "We prove uniform bounds for the area of $\\{|f|\\le\\varepsilon\\}$ in the unit square when one of $\\partial_x^2\\partial_y^2 f$, $\\partial_x^2\\partial_y^3 f$ or $\\partial_x^3\\partial_y^3 f$ is bounded below by one. The…",
+   "date": "2026-12-23",
+   "author": "Yuda Chen"
   },
   {
-   "title": "Invariant subvarieties, reflection groups, and non-abelian Hodge theory",
-   "link": "https://www.semanticscholar.org/paper/04f8b0ebe8ab40b6a5c2bc0a414fd374350905c7",
-   "abs": "We construct two new invariant subvarieties for the $\\mathrm{GL}_2^+(\\mathbb{R})$-action on strata of abelian differentials, which are related to the reflection groups $W(F_4)$ and $W(H_3)$ respectively. As a result, we…",
-   "date": "2026-12-14",
-   "author": "Y. Lam · arXiv:2612.23333"
+   "title": "On the seventh Busemann-Petty problem",
+   "link": "https://arxiv.org/abs/2612.39407v1",
+   "abs": "Busemann and Petty asked which normed space of a given dimension has the smallest Busemann-Hausdorff area of its unit sphere. We show that in dimension three the icosidodecahedron gives a smaller area than the Euclidean…",
+   "date": "2026-12-23",
+   "author": "Andriy Prymak"
   }
  ],
  "代数": [
   {
-   "title": "Generic Anosov Flows are Kinematic Fast Dynamos",
-   "link": "https://www.semanticscholar.org/paper/bdf83667aa64c6957157dc02601c9c80d68b6c18",
-   "abs": "We prove that kinematic fast dynamos are $C^\\infty$-generic among volume-preserving Anosov flows on closed 3-manifolds. The key idea is to use Pollicott-Ruelle resonances to derive a lower bound for the dynamo growth…",
-   "date": "2026-12-22",
-   "author": "Isidro Benaroya、A. Enciso 等 · arXiv:2612.37561"
+   "title": "The order of the top Hodge class on $\\mathscr A_g$ and $\\mathscr M_g$",
+   "link": "https://arxiv.org/abs/2612.39762v1",
+   "abs": "For $g\\geq2$, we show that pullback along the Torelli morphism $τ_g:\\mathscr M_g\\rightarrow\\mathscr A_g$ in characteristic 0 halves the order of every positive power of the top Hodge class $λ_g$. More precisely, for…",
+   "date": "2026-12-23",
+   "author": "Emma Bishop"
   },
   {
-   "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
-   "link": "https://www.semanticscholar.org/paper/aa77d629313e1403ed8c6a312e1273d17f13e37d",
-   "abs": "What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract…",
-   "date": "2026-12-22",
-   "author": "Takuo Hamaguchi · arXiv:2612.37603"
+   "title": "Smooth Approximation of \\(ω\\)-Plurisubharmonic Functions and the Polar Locus of a Big Class",
+   "link": "https://arxiv.org/abs/2612.39721v1",
+   "abs": "We give negative answers to two questions of Eyssidieux, Guedj and Zeriahi by constructing counterexamples on projective manifolds of any dimension \\(n\\geq 3\\). First, we show that a Hölder continuous…",
+   "date": "2026-12-23",
+   "author": "Xiangsen Qin"
   },
   {
-   "title": "From photonic crystal to differential geometry: metric-free discrete electrodynamics of a cylindrical fiber Bragg grating",
-   "link": "https://www.semanticscholar.org/paper/7c265d4a688b7b7b28430cc5112fed2b81e5fdbd",
-   "abs": "We discuss the geometric formulation of a cylindrical fiber Bragg grating in terms of the exterior algebra. First we write Maxwell equations in the premetric form and express the material relations as $G=Y\\star_g F$…",
-   "date": "2026-12-22",
-   "author": "Gökay Gökcan、Hasan Oguz 等 · arXiv:2612.37159"
+   "title": "Gauss-Manin connection and higher local fields",
+   "link": "https://arxiv.org/abs/2612.39657v1",
+   "abs": "We show how Parshin residues of differential forms along branches of complete flags on varieties lead to horizontal maps on Gauss-Manin differential modules associated with top relative de Rham cohomology of function…",
+   "date": "2026-12-23",
+   "author": "Sergey Gorchinskiy"
   },
   {
-   "title": "On the isometry groups of Hilbert and Thompson geometries",
-   "link": "https://www.semanticscholar.org/paper/c470b7c4457aac54125830f76e8f032ea34d5380",
-   "abs": "We determine the isometry groups of Hilbert and Thompson geometries of arbitrary dimension: each surjective isometry of Hilbert's projective metric on $\\mathbb{P}(C)$ is induced either by a gauge-preserving or a…",
-   "date": "2026-12-21",
-   "author": "B. Lemmens、M. Roelands 等 · arXiv:2612.35072"
+   "title": "The classification of Enriques manifolds of $\\mathrm{K3}^{[n]}$-type",
+   "link": "https://arxiv.org/abs/2612.39645v1",
+   "abs": "We show that an Enriques manifold whose universal covering is a hyper-Kähler manifold of $\\mathrm{K3}^{[n]}$-type is always associated to an Enriques surface. More precisely, we show that a group of automorphisms of…",
+   "date": "2026-12-23",
+   "author": "Emanuele Macrì"
   },
   {
-   "title": "A Geometric Origin for S3 Automorphism from the D4⊕D4 Decomposition of the E8 Root Lattice",
-   "link": "https://www.semanticscholar.org/paper/a8cbcc30be264e340fb2ff9eee2564387586732d",
-   "abs": "The 240 roots of the E8 lattice split, under its D4 ⊕ D4 sublattice, into the 48 roots of the two D4 factors and 192 mixed roots. We show at the level of roots that the mixed roots form exactly three modules of 64, each…",
-   "date": "2026-12-21",
-   "author": "Zen Duras、Javier Moreno Buenafe"
+   "title": "Bouchard--Eynard topological recursion: x-y duality and integrability",
+   "link": "https://arxiv.org/abs/2612.39573v1",
+   "abs": "We consider the Bouchard--Eynard topological recursion, which is an extension of the Eynard--Orantin topological recursion to spectral curves with higher ramification points. Such spectral curves are constructed from…",
+   "date": "2026-12-23",
+   "author": "N. K. Chidambaram"
   }
  ],
  "分析": [
   {
-   "title": "Developing a contextual learning module on quadratic equations to enhance mathematical conceptual understanding",
-   "link": "https://www.semanticscholar.org/paper/4871a8a413a054c55b898649cbd8378638c999de",
-   "abs": "Background: Learning quadratic equations requires students to establish meaningful connections between mathematical concepts, symbolic representations, and real-life situations. However, conventional instructional…",
-   "date": "2026-12-24",
-   "author": "Widya Putri Mauliza Daulay、Ella Andhany"
-  },
-  {
-   "title": "Numerical simulation and analysis of fractional order Ebola-malaria co-infection model",
-   "link": "https://www.semanticscholar.org/paper/f479300961f8c7cff1aafcd8d729a532c14e095d",
-   "abs": "",
+   "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem",
+   "link": "https://arxiv.org/abs/2612.39753v1",
+   "abs": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
    "date": "2026-12-23",
-   "author": "Ajay Kumar、D. Bahuguna 等"
+   "author": "Abdulaziz E. Alsalem"
   },
   {
-   "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
-   "link": "https://www.semanticscholar.org/paper/df103c2633c0c8e2a80942e5315298ea5c79be11",
-   "abs": "AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI? Our Goldbach is an open community in which anyone can take part with an AI…",
+   "title": "The Sharper Erdős-Turán Inequality",
+   "link": "https://arxiv.org/abs/2612.39733v1",
+   "abs": "We prove the sharp Erdős-Turán inequality for the equidistribution of the zeros of a polynomial in terms of its average size on the unit circle. The optimal constant is expressed in terms of a special value of a…",
    "date": "2026-12-23",
-   "author": "Our Goldbach · arXiv:2612.38135"
+   "author": "Emanuel Carneiro"
   },
   {
-   "title": "A Unified Approach to Asymptotics Beyond All Orders: I. Renormalizing the Rainbow",
-   "link": "https://www.semanticscholar.org/paper/5fc3a391aca1c0ec15a938a0924c07803b640b33",
-   "abs": "We develop a unified perturbative renormalization group (RG) framework for asymptotics beyond all orders that generates its own asymptotic basis, tracks orders systematically across scales, and resums exponentially…",
+   "title": "Global $L^2$ Estimates for Oscillatory Integral Operators with Polynomial Phase",
+   "link": "https://arxiv.org/abs/2612.39627v1",
+   "abs": "For one-dimensional oscillatory integral operators with real-analytic phases, Phong and Stein showed that the Newton polygon of the mixed Hessian of the phase determines the sharp local $L^2$-decay. For globally defined…",
    "date": "2026-12-23",
-   "author": "Min-Hui Zhu、N. Goldenfeld · arXiv:2612.38185"
+   "author": "Minbeom Kang"
   },
   {
-   "title": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
-   "link": "https://www.semanticscholar.org/paper/d4d8d44fe7b7f9fa7172eefef19fc5089d52d52b",
-   "abs": "Activation steering modifies model behavior at inference time using directions extracted from internal representations. For reasoning calibration, vectors extracted from one domain can transfer to others, but the…",
-   "date": "2026-12-22",
-   "author": "Yung-Hsuan Yang、Wen-Yu Wang 等 · arXiv:2612.36266"
+   "title": "Cartesian grids and planar sublevel sets for mixed derivatives",
+   "link": "https://arxiv.org/abs/2612.39624v1",
+   "abs": "We prove uniform bounds for the area of $\\{|f|\\le\\varepsilon\\}$ in the unit square when one of $\\partial_x^2\\partial_y^2 f$, $\\partial_x^2\\partial_y^3 f$ or $\\partial_x^3\\partial_y^3 f$ is bounded below by one. The…",
+   "date": "2026-12-23",
+   "author": "Yuda Chen"
+  },
+  {
+   "title": "Strips and iterated commutators, a counterexample to the characterization of symbols of repeated commutators of dyadic shift by Chang-Fefferman class",
+   "link": "https://arxiv.org/abs/2612.39583v1",
+   "abs": "How can a function have a great deal of Haar coefficient energy on a small set while its iterated commutator with the odd sibling shift stays bounded? The key step is a calculation on one dyadic strip. The multiscale…",
+   "date": "2026-12-23",
+   "author": "Komla Domelevo"
   }
  ],
  "概率与统计": [
@@ -259,42 +259,78 @@ window.LBLB_PAPERS = {
    "author": "Jing Jiang"
   }
  ],
- "拓扑学": [],
+ "拓扑学": [
+  {
+   "title": "On the half-Conway polynomial of knots admitting a projection with the amphichiral splitting property",
+   "link": "https://arxiv.org/abs/2612.38878v1",
+   "abs": "We consider a strongly negative amphichiral knot with a diagram in which the involution is visible. Suppose that a circle on the projection sphere passes through the two fixed points of the involution, meets the diagram…",
+   "date": "2026-12-23",
+   "author": "Antonio F. Costa"
+  },
+  {
+   "title": "Categorical motivic spectra and categorical motives",
+   "link": "https://arxiv.org/abs/2612.38636v1",
+   "abs": "We develop a theory of categorical motivic spectra over quasi-compact quasi-separated derived schemes. Using twisted framed correspondences and categorical spectra, we construct the category $\\mathrm{PCatSH}(S)$ of…",
+   "date": "2026-12-23",
+   "author": "Bo Zhang"
+  },
+  {
+   "title": "Good exponential growth for free loop spaces of polyhedral products",
+   "link": "https://arxiv.org/abs/2612.38599v1",
+   "abs": "We establish good exponential growth in the rational homology of the free loop spaces of a broad class of rationally hyperbolic polyhedral products. As an application, we obtain lower bounds on the exponential growth…",
+   "date": "2026-12-23",
+   "author": "Lewis Stanton"
+  },
+  {
+   "title": "Torsion in flag complexes and the size of Moore spaces",
+   "link": "https://arxiv.org/abs/2612.38458v1",
+   "abs": "We study the minimum number $t(m)$ of vertices of a flag complex whose first integral homology contains an element of order $m$. Without the flag condition this minimum has order $\\sqrt{\\ln m}$. We prove that…",
+   "date": "2026-12-23",
+   "author": "Juntao Jin"
+  },
+  {
+   "title": "The first cohomology of the monochromatic comodule $M^1_{n-1}$ for an odd prime and $n\\ge 4$",
+   "link": "https://arxiv.org/abs/2612.38100v1",
+   "abs": "From the view point of chromatic stable homotopy theory, it is interesting to know the structure of the cohomology of the monochromatic comodules $M^s_n$. In the previous paper in Nagoya Mathematical Journal, R.~Kato…",
+   "date": "2026-12-23",
+   "author": "Katsumi Shimomura"
+  }
+ ],
  "复分析": [
   {
-   "title": "A Unified Approach to Asymptotics Beyond All Orders: I. Renormalizing the Rainbow",
-   "link": "https://www.semanticscholar.org/paper/5fc3a391aca1c0ec15a938a0924c07803b640b33",
-   "abs": "We develop a unified perturbative renormalization group (RG) framework for asymptotics beyond all orders that generates its own asymptotic basis, tracks orders systematically across scales, and resums exponentially…",
+   "title": "Smooth Approximation of \\(ω\\)-Plurisubharmonic Functions and the Polar Locus of a Big Class",
+   "link": "https://arxiv.org/abs/2612.39721v1",
+   "abs": "We give negative answers to two questions of Eyssidieux, Guedj and Zeriahi by constructing counterexamples on projective manifolds of any dimension \\(n\\geq 3\\). First, we show that a Hölder continuous…",
    "date": "2026-12-23",
-   "author": "Min-Hui Zhu、N. Goldenfeld · arXiv:2612.38185"
+   "author": "Xiangsen Qin"
   },
   {
-   "title": "Network System Forecasting Despite Topology Perturbation",
-   "link": "https://www.semanticscholar.org/paper/7bc48ed70c2fc2554d724a7a4c2283c88d35e7ca",
-   "abs": "Many real-world complex systems, such as epidemic, traffic, and logistics systems, are dynamical systems on networks: each node evolves under its own dynamics and interacts with its neighbours through a sparse topology.…",
-   "date": "2026-12-22",
-   "author": "Ramzi Dakhmouche、I. Lunati 等 · arXiv:2612.36648"
+   "title": "Global stability of the pluriclosed flow on compact Bismut flat manifolds",
+   "link": "https://arxiv.org/abs/2612.39715v1",
+   "abs": "We prove the global stability of the pluriclosed flow on compact complex manifolds admitting a Bismut flat metric, that is, each solution exists for all positive times and converges to a Bismut flat metric. To this end…",
+   "date": "2026-12-23",
+   "author": "Giuseppe Barbaro"
   },
   {
-   "title": "Quantitative ultrasound imaging in layered media with a random microstructure",
-   "link": "https://www.semanticscholar.org/paper/77ec55f0848fd6abb4339557f69f2509843fc7cb",
-   "abs": "We address the quantitative reconstruction of the effective acoustic parameters of a two-layer medium with a random microstructure from ultrasound backscattering measurements: the effective sound speed of each layer and…",
-   "date": "2026-12-22",
-   "author": "Sofia Casabiell、J. Garnier 等 · arXiv:2612.36906"
+   "title": "BNQN method always finds roots of generic square systems of complex polynomial equations",
+   "link": "https://arxiv.org/abs/2612.39606v1",
+   "abs": "Let $f$ be a holomorphic map between open subsets of $\\C^n$. We show that a nondegenerate critical point of $\\|f\\|^2$ which is not a zero of $f$ is always a saddle point, and we bound its index. This supplies (and…",
+   "date": "2026-12-23",
+   "author": "Tuyen Trung Truong"
   },
   {
-   "title": "Asymptotic Behavior of Solutions to Singularly Perturbed Systems with Two Symmetric Double Poles",
-   "link": "https://www.semanticscholar.org/paper/69c8bbdd37891bbb8ad90db10b4bc5e5acde069b",
-   "abs": "This paper investigates the asymptotic behavior of solutions to a system of singularly perturbed differential equations whose coefficient functions have two symmetric double poles in the complex plane. The system is…",
-   "date": "2026-12-22",
-   "author": "K. Alybaev、M. Nurmatova 等"
+   "title": "Complex Interpolation: Even Two Compact Endpoints Are Not Enough",
+   "link": "https://arxiv.org/abs/2612.39516v1",
+   "abs": "For every $\\varepsilon>0$ we construct a single inclusion of Banach couples whose endpoint restrictions are compact contractions, yet whose ball measure of noncompactness exceeds $1-\\varepsilon$ at every interior…",
+   "date": "2026-12-23",
+   "author": "Radosław Szwedek"
   },
   {
-   "title": "A short proof of the uniform Sobolev inequality on Kahler spaces",
-   "link": "https://www.semanticscholar.org/paper/fae5e9ba0db7173f8b838c742c951cc7daa73d11",
-   "abs": "The uniform Sobolev inequality of Guo, Phong, Song and Sturm is a basic tool for geometric analysis on singular Kahler spaces. We give a short proof of this inequality, based on an $L^\\infty$-estimate for the Poisson…",
-   "date": "2026-12-21",
-   "author": "Bin Guo、Jian Song 等 · arXiv:2612.34995"
+   "title": "Algebraic Dependence of Meromorphic Functions Sharing Four Values",
+   "link": "https://arxiv.org/abs/2612.39512v1",
+   "abs": "Let $f$ and $g$ be nonconstant meromorphic functions on $\\C$ that share four distinct values ignoring multiplicities. We prove that $f$ and $g$ are algebraically dependent over $\\C$. Moreover, we determine all possible…",
+   "date": "2026-12-23",
+   "author": "Zhi-Tao Wen"
   }
  ],
  "微分方程": [
