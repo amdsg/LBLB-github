@@ -39,39 +39,39 @@ window.LBLB_PAPERS = {
  ],
  "几何": [
   {
-   "title": "Wulff Variations and Facet Weights for Mean Projected $p$-Capacity as $p\\downarrow 1$",
-   "link": "https://arxiv.org/abs/2612.41163v1",
-   "abs": "As $p\\downarrow1$, the normalized mean exterior $p$-capacities of the $(k+2)$-dimensional projections of a convex body in $\\R^n$ tends to the Steiner coefficient of degree $k+1$. We prove that the Wulff difference…",
-   "date": "2026-12-24",
-   "author": "Rubin Zhang"
+   "title": "From photonic crystal to differential geometry: metric-free discrete electrodynamics of a cylindrical fiber Bragg grating",
+   "link": "https://www.semanticscholar.org/paper/7c265d4a688b7b7b28430cc5112fed2b81e5fdbd",
+   "abs": "We discuss the geometric formulation of a cylindrical fiber Bragg grating in terms of the exterior algebra. First we write Maxwell equations in the premetric form and express the material relations as $G=Y\\star_g F$…",
+   "date": "2026-12-22",
+   "author": "Gökay Gökcan、Hasan Oguz 等 · arXiv:2612.37159"
   },
   {
-   "title": "Regularity results for some anisotropic isoperimetric problems with double density",
-   "link": "https://arxiv.org/abs/2612.41126v1",
-   "abs": "We study the regularity properties of solutions to weighted anisotropic isoperimetric problems. More precisely, we establish a regularity result under the following weak assumptions on the densities: the $α$-Hölder…",
-   "date": "2026-12-24",
-   "author": "Bohdan Bulanyi"
+   "title": "On the Richness of Dynamics of Geodesic Flows on Nearly Round Spheres",
+   "link": "https://www.semanticscholar.org/paper/29cb85190de4e2a37566bc3599660ebcfd0fa7bd",
+   "abs": "Motivated by problems of metric entropy, it is proved that any near-identity smooth symplectic embedding of a disc in the plane is realised by a Poincaré map of a nearly round geodesic flow on the 2-sphere. More…",
+   "date": "2026-12-20",
+   "author": "Andrew Clarke · arXiv:2612.33427"
   },
   {
-   "title": "Monochromatic degenerate triangles in the max-norm plane",
-   "link": "https://arxiv.org/abs/2612.41061v1",
-   "abs": "Natalchenko and Sagdeev conjectured that if $a,b$ are coprime positive integers that are different modulo $3$, then every $3$-coloring of the max-norm plane contains a monochromatic triangle with side lengths $a,b,a+b$.…",
-   "date": "2026-12-24",
-   "author": "Arsenii Sagdeev"
+   "title": "Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry",
+   "link": "https://www.semanticscholar.org/paper/e6cb34b4f96906d395cb666ca21f7d44b5e3817d",
+   "abs": "Learning equivalence classes removes redundancy by identifying different realizations that represent the same input. Existing group-based equivalence methods accommodate redundant variation through a shared…",
+   "date": "2026-12-18",
+   "author": "Tai Hyoung Rhee、Chae-Hyeon Song 等 · arXiv:2612.30001"
   },
   {
-   "title": "Functional Chord Measures and Their Minkowski Problems",
-   "link": "https://arxiv.org/abs/2612.40911v1",
-   "abs": "We establish a two-sided variational formula for functional chord integrals of all orders q>0 using a new integral-geometric approach. Two chord measures for log-concave functions arise naturally in this formula, one on…",
-   "date": "2026-12-24",
-   "author": "Károly J. Böröczky"
+   "title": "Multiphysics Optimization for Magnetic Refrigeration -- Part 1: Coupled Model and Derivatives for the Active Magnetic Regenerator",
+   "link": "https://www.semanticscholar.org/paper/192bb67dc07464cdf8fcfc6be7cdc2fb3bab43db",
+   "abs": "Magnetic refrigeration is based on the magnetocaloric effect, which describes the temperature increase or decrease of a material upon magnetization or demagnetization. In practice, the magnetocaloric material is…",
+   "date": "2026-12-14",
+   "author": "Boian Balouchev、Yusuf T. Elbadry 等 · arXiv:2612.22107"
   },
   {
-   "title": "On De Giorgi's Definition of Quasi-Riemannian Manifolds",
-   "link": "https://arxiv.org/abs/2612.40798v1",
-   "abs": "Let $A$ be a diffusion on $\\mathbb{R}^n$ with $n\\ge 2$, and let $d_A$ be its intrinsic distance. We prove that the normalized $n$-dimensional Hausdorff measure $\\mathcal{H}^n_{d_A}$ has density $\\sqrt{\\det A^{-1}}$ with…",
-   "date": "2026-12-24",
-   "author": "Hongyan Sun"
+   "title": "Invariant subvarieties, reflection groups, and non-abelian Hodge theory",
+   "link": "https://www.semanticscholar.org/paper/04f8b0ebe8ab40b6a5c2bc0a414fd374350905c7",
+   "abs": "We construct two new invariant subvarieties for the $\\mathrm{GL}_2^+(\\mathbb{R})$-action on strata of abelian differentials, which are related to the reflection groups $W(F_4)$ and $W(H_3)$ respectively. As a result, we…",
+   "date": "2026-12-14",
+   "author": "Y. Lam · arXiv:2612.23333"
   }
  ],
  "代数": [
@@ -187,78 +187,42 @@ window.LBLB_PAPERS = {
  ],
  "组合与图论": [
   {
-   "title": "A counterexample to Tuza's saturation conjecture",
-   "link": "https://arxiv.org/abs/2612.41430v1",
-   "abs": "Let $\\text{sat}(n,H)$ be the minimum number of edges in a maximal $H$-free graph on $n$ vertices. Tuza's conjecture asserts that $\\text{sat}(n,H)/n$ converges as $n\\to\\infty$ for every $H$ with an edge. We construct a…",
-   "date": "2026-12-24",
-   "author": "Mei Lu"
+   "title": "On the Combinatorics of Khovanov-Lee homology",
+   "link": "https://www.semanticscholar.org/paper/7250fa9ad308926b5ee0fc1ca52c0ed15e1e39ff",
+   "abs": "Following Bar-Natan and Morrison, we decategorify the Khovanov--Lee homology theory and introduce a combinatorial object, termed the Lucas coloring, associated with a 4-regular graph. We establish an explicit connection…",
+   "date": "2026-12-19",
+   "author": "Pravakar Paul · arXiv:2612.32458"
   },
   {
-   "title": "New scattered pentanomials, quadrinomials, trinomials and maximum $h$-scattered subspaces",
-   "link": "https://arxiv.org/abs/2612.41396v1",
-   "abs": "We study $\\mathbb{F}_q$-subspaces of $\\mathbb{F}_{q^n}^r$ parametrized by sums of iterates of a semilinear map $P$ with coefficients in $\\mathbb{F}_{q^n}$. For $r=2$, $n=2t$ and $t\\ge3$ we characterize when $\\{uz+Pz\\}$…",
-   "date": "2026-12-24",
-   "author": "Alessandro Giannoni"
+   "title": "A Model for Teaching Discrete Mathematics Using Interactive Formal Proof Assistants",
+   "link": "https://www.semanticscholar.org/paper/6c63abde2cf207185f70becd51d4a1ed870a8ad5",
+   "abs": "This article provides a theoretical substantiation and development of a model for teaching discrete mathematics using interactive formal proof assistants. The relevance of this research stems from the need to improve…",
+   "date": "2026-12-15",
+   "author": "I. Nechai"
   },
   {
-   "title": "A Linear Upper Bound in Paz's Length Conjecture",
-   "link": "https://arxiv.org/abs/2612.41381v1",
-   "abs": "Let $S$ generate the full matrix algebra $M_n(F)$ over an arbitrary field. Its length $\\ell(S)$ is the least $k$ such that products of at most $k$ elements of $S$, including the empty product, span $M_n(F)$. We prove…",
-   "date": "2026-12-24",
-   "author": "Igor Vorotnikov"
+   "title": "On a problem of Erdős and Tuza concerning hypergraph transversals",
+   "link": "https://www.semanticscholar.org/paper/a6ae887f550d2fd223294553c3995860ecf7348f",
+   "abs": "Erdős and Tuza [Graph theory, combinatorics, and algorithms, Vol. 1, 2 (Kalamazoo, MI, 1992)] asked whether every connected 4-uniform hypergraph with $n$ vertices and $m$ edges has a transversal of size at most…",
+   "date": "2026-12-06",
+   "author": "J. Campbell · arXiv:2612.09852"
   },
   {
-   "title": "The stability threshold for colouring reconfiguration",
-   "link": "https://arxiv.org/abs/2612.41364v1",
-   "abs": "The stability threshold of a graph $G$ is the least integer $k(G)$ such that the reconfiguration graph of proper $k$-colourings of $G$ has the same diameter for all $k\\ge k(G)$. For every $Δ\\ge 3$, we show that the…",
-   "date": "2026-12-24",
-   "author": "Wouter Cames van Batenburg"
+   "title": "Combinatorial Laplacians and relative homology of simplicial pairs",
+   "link": "https://www.semanticscholar.org/paper/6ee8f11865ee631ea38abafe1f90f54294dd2bf4",
+   "abs": "",
+   "date": "2026-12-01",
+   "author": "Xiong-Feng Zhan、Xue-Yi Huang 等"
   },
   {
-   "title": "Sunflowers and Friends: New Bounds via Quasi-Additivity",
-   "link": "https://arxiv.org/abs/2612.41326v1",
-   "abs": "Let $s_k(n)$ be the maximum cardinality of a family of subsets of an $n$-element set containing no sunflower with $k$ distinct members. In this paper we prove that, for every $k\\ge3$, \\[ s_k(n)\\le…",
-   "date": "2026-12-24",
-   "author": "Simone Costa"
+   "title": "Uniformly Prime Graphs: A Comprehensive Study",
+   "link": "https://www.semanticscholar.org/paper/532d47d3851a6498a834bd724e4aeeddb065a192",
+   "abs": "A graph of order \\(N\\) is uniformly prime if it admits a bijective vertex labeling by every interval of \\(N\\) consecutive positive integers such that adjacent labels are coprime. We develop a comprehensive theory of…",
+   "date": "2026-12-01",
+   "author": "Jing Zhang、Yuan Li · arXiv:2612.00979"
   }
  ],
- "线性代数": [
-  {
-   "title": "A Linear Upper Bound in Paz's Length Conjecture",
-   "link": "https://arxiv.org/abs/2612.41381v1",
-   "abs": "Let $S$ generate the full matrix algebra $M_n(F)$ over an arbitrary field. Its length $\\ell(S)$ is the least $k$ such that products of at most $k$ elements of $S$, including the empty product, span $M_n(F)$. We prove…",
-   "date": "2026-12-24",
-   "author": "Igor Vorotnikov"
-  },
-  {
-   "title": "Fixed-period simultaneous splitting over iterated Laurent series fields",
-   "link": "https://arxiv.org/abs/2612.41098v1",
-   "abs": "Let $F=k((t_1))\\cdots((t_r))$, where $k$ is algebraically closed of characteristic zero, and let $p$ be a prime. For $2\\le d\\le r$ and $e\\ge1$, we compute the smallest degree of an extension that kills all of…",
-   "date": "2026-12-24",
-   "author": "Marina Palaisti"
-  },
-  {
-   "title": "A cyclic trace formula and the classification of Hopf algebras of prime dimension",
-   "link": "https://arxiv.org/abs/2612.40999v1",
-   "abs": "Let $p$ and $q$ be distinct primes. We prove that every Hopf algebra of dimension $p$ over an algebraically closed field of characteristic $q$ is isomorphic to the group algebra of the cyclic group of order $p$. Our…",
-   "date": "2026-12-24",
-   "author": "Xiangqian Guo"
-  },
-  {
-   "title": "The Ziegler spectrum of a discrete valuation ring",
-   "link": "https://arxiv.org/abs/2612.40888v1",
-   "abs": "In this expository note we describe the Ziegler spectrum of a discrete valuation ring, culminating with its quasi-compactness. We emphasize the interconnection between model theory and representation theory.",
-   "date": "2026-12-24",
-   "author": "Pablo S. Ocal"
-  },
-  {
-   "title": "Fourier transform of color Batalin-Vilkovisky algebras",
-   "link": "https://arxiv.org/abs/2612.40374v1",
-   "abs": "Let $X$ be a finite-dimensional $\\mathbb Z\\times G$-graded vector space over a field of characteristic zero, where $G$ is an abelian group with a commutation factor. We prove that the Fourier transform identifies the…",
-   "date": "2026-12-24",
-   "author": "Ruobing Chen"
-  }
- ],
+ "线性代数": [],
  "拓扑学": [
   {
    "title": "Mapping class groups of simply connected 6-manifolds with torsion-free homology",
@@ -335,39 +299,39 @@ window.LBLB_PAPERS = {
  ],
  "微分方程": [
   {
-   "title": "Calabi's Conjectures for Hypersurfaces",
-   "link": "https://arxiv.org/abs/2612.41446v1",
-   "abs": "In 1965, Calabi conjectured that all complete smooth minimal hypersurfaces $Σ^n$ in $\\mathbb{R}^{n+1}$ are unbounded, and if nonflat have unbounded projections on every $(n-1)$-dimensional subspace of…",
+   "title": "Genetic Risk and Threshold-Crossing Times in a Model of Alzheimer's Disease Progression",
+   "link": "https://www.semanticscholar.org/paper/aae9fde36bc9b63284c9f8868a08ac31779b0c1b",
+   "abs": "We study when a dimensionless burden index first reaches a prescribed threshold in a three-level ordinary differential equation model of Alzheimer's disease progression. The model incorporates a normalized genetic-risk…",
    "date": "2026-12-24",
-   "author": "Niels Martin Møller"
+   "author": "Hsuan-Wei Lee、Ruey-An Shiu · arXiv:2612.40180"
   },
   {
-   "title": "Sharp nodal length for bounded real potentials on surfaces",
-   "link": "https://arxiv.org/abs/2612.41436v1",
-   "abs": "In this paper, we establish optimal bounds for the nodal length of nontrivial real solutions of $Δ_g u+Vu=0$ on smooth closed connected Riemannian surfaces with bounded real potentials. More precisely, we show that the…",
+   "title": "Optimal contract design without martingale representation",
+   "link": "https://www.semanticscholar.org/paper/9fb28347eabc7e356cbfbc9088880c3260c029e9",
+   "abs": "This paper describes a new methodology for reducing the dynamic optimal contracting problems of the second-best type to the associated single-entity control problems. Such a reduction allows one to study the resulting…",
    "date": "2026-12-24",
-   "author": "Igor Kukavica"
+   "author": "Ibrahim Ekren、Sergey Nadtochiy · arXiv:2612.40115"
   },
   {
-   "title": "The mean-field limit of the log Sobolev constant",
-   "link": "https://arxiv.org/abs/2612.41399v1",
-   "abs": "We exactly characterise the limit as $N \\to \\infty$ of the logarithmic Sobolev constant for mean-field Gibbs measures on the $d$-dimensional torus, both for symmetric observables and for arbitrary labelled observables.…",
+   "title": "Weak Error Estimates for Spectral Galerkin Approximation of Superlinear SPDEs with Multiplicative Noise",
+   "link": "https://www.semanticscholar.org/paper/9a95dbe87ba9cb5ce720096f0eab519394cce4f7",
+   "abs": "We establish sharp weak error estimates for the spectral Galerkin approximation of a class of superlinear stochastic partial differential equations with multiplicative noise. The main difficulty is that existing…",
    "date": "2026-12-24",
-   "author": "Matias G. Delgadino"
+   "author": "Min-Xing Zhang、Yong-Kui Zou 等 · arXiv:2612.40373"
   },
   {
-   "title": "Liouville criteria at the vorticity exponent $15/8$ for the stationary Navier--Stokes equations in $\\mathbb{R}^3$",
-   "link": "https://arxiv.org/abs/2612.41376v1",
-   "abs": "Let $(u,P)$ be a smooth solution of the stationary Navier--Stokes equations in $\\mathbb{R}^3$ with $u(x)\\to0$ at infinity. We prove that $u\\equiv0$ if the vorticity $ω=\\curl u$ belongs to $L^{15/8,q}(\\mathbb{R}^3)$ for…",
+   "title": "Approximation of invariant measures for stochastic differential delay equations with Markovian switching by the semi-implicit Euler-Maruyama method",
+   "link": "https://www.semanticscholar.org/paper/495d8d8bd69377d98c6761a8fe42014f534a0705",
+   "abs": "The semi-implicit Euler-Maruyama method is proposed to approximate invariant measures of stochastic differential delay equations with Markovian switching, which are useful modelling tools to describe complex stochastic…",
    "date": "2026-12-24",
-   "author": "Zhibing Zhang"
+   "author": "Wei Liu、Can Lv 等 · arXiv:2612.40683"
   },
   {
-   "title": "Nonuniqueness of Simply Connected Quadrature Domains",
-   "link": "https://arxiv.org/abs/2612.41371v1",
-   "abs": "We construct two distinct, simply connected quadrature domains satisfying the same quadrature identity supported at a single point. This answers a uniqueness question going back to Aharonov and Shapiro (1976). Our…",
+   "title": "Geometric Separation of Variables for Hodge Moduli",
+   "link": "https://www.semanticscholar.org/paper/0106f1dd3247ef8728d78bb867f4dafd1ada95f2",
+   "abs": "We give a geometric realization of the separation of variables pioneered by Sklyanin and developed for Hitchin systems by Gorsky, Nekrasov, and Rubtsov. For a smooth projective complex curve of genus at least two, we…",
    "date": "2026-12-24",
-   "author": "Kirill Lazebnik"
+   "author": "Daebeom Choi、Sheng-Jing Xu · arXiv:2612.40665"
   }
  ],
  "博弈论": [
